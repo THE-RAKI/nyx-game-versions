@@ -1,0 +1,17 @@
+{
+  "groups": [
+    {
+      "id": "active-duty",
+      "changed": "2026-07-08",
+      "maps": [
+        { "id": "de_ancient", "name": "Ancient" },
+        { "id": "de_anubis", "name": "Anubis" },
+        { "id": "de_cache", "name": "Cache" },
+        { "id": "de_dust2", "name": "Dust II" },
+        { "id": "de_inferno", "name": "Inferno" },
+        { "id": "de_mirage", "name": "Mirage" },
+        { "id": "de_nuke", "name": "Nuke" }
+      ]
+    }
+  ]
+}
